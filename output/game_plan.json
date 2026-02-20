@@ -1,0 +1,84 @@
+{
+  "title": "Asteroid Survivor",
+  "description": "Survive as long as possible in space by dodging asteroids and shooting enemy ships",
+  "framework": "vanilla",
+  "genre": "shooter",
+  "mechanics": {
+    "core_loop": "Player moves left and right to avoid asteroids and shoots bullets to destroy enemy ships",
+    "win_condition": "None, survive as long as possible",
+    "lose_condition": "Player's ship is hit by an asteroid or enemy ship",
+    "player_actions": [
+      "move left",
+      "move right",
+      "shoot bullets"
+    ]
+  },
+  "controls": {
+    "keyboard": {
+      "ArrowLeft": "move left",
+      "ArrowRight": "move right",
+      "Space": "shoot bullets"
+    },
+    "mouse": null
+  },
+  "entities": [
+    {
+      "name": "Player",
+      "description": "The player's ship",
+      "properties": [
+        "position",
+        "velocity",
+        "health"
+      ]
+    },
+    {
+      "name": "Asteroid",
+      "description": "A space rock that can destroy the player's ship",
+      "properties": [
+        "position",
+        "velocity",
+        "size"
+      ]
+    },
+    {
+      "name": "Enemy Ship",
+      "description": "A ship that moves downward and can destroy the player's ship",
+      "properties": [
+        "position",
+        "velocity",
+        "health"
+      ]
+    }
+  ],
+  "visuals": {
+    "style": "dark",
+    "canvas_size": {
+      "width": 800,
+      "height": 600
+    },
+    "color_palette": [
+      "#000000",
+      "#FFFFFF",
+      "#FF0000",
+      "#00FF00",
+      "#0000FF"
+    ]
+  },
+  "game_states": [
+    "menu",
+    "playing",
+    "game_over"
+  ],
+  "scoring": "Score increases by 10 points for each enemy ship destroyed, displayed at the top of the screen",
+  "difficulty": "medium",
+  "implementation_notes": [
+    "Use Canvas API for rendering",
+    "Implement collision detection for player, asteroids, and enemy ships",
+    "Increase enemy and asteroid speed as score increases"
+  ],
+  "file_structure": {
+    "index.html": "The main HTML file that loads the game",
+    "style.css": "The CSS file that styles the game",
+    "game.js": "The JavaScript file that contains the game logic"
+  }
+}
