@@ -236,3 +236,4 @@ Supporting only two frameworks keeps prompt complexity low. Adding Three.js, Pix
 - Python 3.10+
 - `groq` Python package
 - A free Groq API key ([get one here](https://console.groq.com))
+- create a .env file and place groq api key..
